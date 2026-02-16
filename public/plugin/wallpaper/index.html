@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallpaper</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="wallpaper_container">
+        <div class="wallpaper_header">
+            <div class="wallpaper_header_title">Wallpaper</div>
+        </div>
+        <div class="wallpaper_body" id="wallpaper_body">
+            <div class="file_container" id="file_container">
+                <div class="file_item">
+                    <div class="file_name">wallpaper1.jpg</div>
+                </div>
+                <div class="file_item">
+                    <div class="file_name">wallpaper2.jpg</div>
+                </div>
+                <div class="file_item">
+                    <div class="file_name">wallpaper3.jpg</div>
+                    </div>
+            </div>
+        </div>
+        <div class="add_btn" id="add_btn"><input type="file" class="wallpaper_input" id="wallpaper_input" hidden/>+</div>
+
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>    
+</body>
+</html>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <book number = "1">
+        <L>ኦሪት ዘፍጥረት</L>
+        <S>ዘፍ</S>
+    </book>
+    <book number = "2">
+        <L>ኦሪት ዘጸአት</L>
+        <S>ዘጸ</S>
+    </book>
+    <book number = "3">
+        <L>ኦሪት ዘሌዋውያን</L>
+        <S>ዘሌ</S>
+    </book>
+    <book number = "4">
+        <L>ኦሪት ዘኍልቍ</L>
+        <S>ዘኍ</S>
+    </book>
+    <book number = "5">
+        <L>ኦሪት ዘዳግም</L>
+        <S>ዘዳ</S>
+    </book>
+    <book number = "6">
+        <L>መጽሐፈ ኢያሱ ወልደ ነዌ</L>
+        <S>ኢያሱ</S>
+    </book>
+    <book number = "7">
+        <L>መጽሐፈ መሣፍንት</L>
+        <S>መሣ</S>
+    </book>
+    <book number = "8">
+        <L>መጽሐፈ ሩት</L>
+        <S>ሩት</S>
+    </book>
+    <book number = "9">
+        <L>መጽሐፈ ሳሙኤል ቀዳማዊ</L>
+        <S>1ኛ ሳሙ</S>
+    </book>
+    <book number = "10">
+        <L>መጽሐፈ ሳሙኤል ካልዕ</L>
+        <S>2ኛ ሳሙ</S>
+    </book>
+    <book number = "11">
+        <L>መጽሐፈ ነገሥት ቀዳማዊ</L>
+        <S>1ኛ ነገ</S>
+    </book>
+    <book number = "12">
+        <L>መጽሐፈ ነገሥት ካልዕ</L>
+        <S>2ኛ ነገ</S>
+    </book>
+    <book number = "13">
+        <L>መጽሐፈ ዜና መዋዕል ቀዳማዊ</L>
+        <S>1ኛ ዜና</S>
+    </book>
+    <book number = "14">
+        <L>መጽሐፈ ዜና መዋዕል ካልዕ</L>
+        <S>2ኛ ዜና</S>
+    </book>
+    <book number = "15">
+        <L>መጽሐፈ ዕዝራ</L>
+        <S>ዕዝ</S>
+    </book>
+    <book number = "16">
+        <L>መጽሐፈ ነህምያ</L>
+        <S>ነህ</S>
+    </book>
+    <book number = "17">
+        <L>መጽሐፈ አስቴር</L>
+        <S>አስቴር</S>
+    </book>
+    <book number = "18">
+        <L>መጽሐፈ ኢዮብ።</L>
+        <S>ኢዮ</S>
+    </book>
+    <book number = "19">
+        <L>መዝሙረ ዳዊት።</L>
+        <S>መዝ</S>
+    </book>
+    <book number = "20">
+        <L>መጽሐፈ ምሳሌ</L>
+        <S>ምሳ</S>
+    </book>
+    <book number = "21">
+        <L>መጽሐፈ መክብብ</L>
+        <S>መክ</S>
+    </book>
+    <book number = "22">
+        <L>መኃልየ መኃልይ ዘሰሎሞን</L>
+        <S>መኃ</S>
+    </book>
+    <book number = "23">
+        <L>ትንቢተ ኢሳይያስ</L>
+        <S>ኢሳ</S>
+    </book>
+    <book number = "24">
+        <L>ትንቢተ ኤርምያስ</L>
+        <S>ኤር</S>
+    </book>
+    <book number = "25">
+        <L>ሰቆቃው ኤርምያስ</L>
+        <S>ሰቆ</S>
+    </book>
+    <book number = "26">
+        <L>ትንቢተ ሕዝቅኤል</L>
+        <S>ሕዝ</S>
+    </book>
+    <book number = "27">
+        <L>ትንቢተ ዳንኤል</L>
+        <S>ዳን</S>
+    </book>
+    <book number = "28">
+        <L>ትንቢተ ሆሴዕ</L>
+        <S>ሆሴ</S>
+    </book>
+    <book number = "29">
+        <L>ትንቢተ ኢዮኤል</L>
+        <S>ኢዮ</S>
+    </book>
+    <book number = "30">
+        <L>ትንቢተ አሞጽ</L>
+        <S>አሞ</S>
+    </book>
+    <book number = "31">
+        <L>ትንቢተ አብድዩ</L>
+        <S>አብድዩ</S>
+    </book>
+    <book number = "32">
+        <L>ትንቢተ ዮናስ</L>
+        <S>ዮና</S>
+    </book>
+    <book number = "33">
+        <L>ትንቢተ ሚክያስ</L>
+        <S>ሚክ</S>
+    </book>
+    <book number = "34">
+        <L>ትንቢተ ናሆም</L>
+        <S>ናሆም</S>
+    </book>
+    <book number = "35">
+        <L>ትንቢተ ዕንባቆም</L>
+        <S>ዕን</S>
+    </book>
+    <book number = "36">
+        <L>ትንቢተ ሶፎንያስ</L>
+        <S>ሶፎ</S>
+    </book>
+    <book number = "37">
+        <L>ትንቢተ ሐጌ</L>
+        <S>ሐጌ</S>
+    </book>
+    <book number = "38">
+        <L>ትንቢተ ዘካርያስ</L>
+        <S>ዘካ</S>
+    </book>
+    <book number = "39">
+        <L>ትንቢተ ሚልክያ</L>
+        <S>ሚል</S>
+    </book>
+    <book number = "40">
+        <L>የማቴዎስ ወንጌል</L>
+        <S>ማቴ</S>
+    </book>
+    <book number = "41">
+        <L>የማርቆስ ወንጌል</L>
+        <S>ማር</S>
+    </book>
+    <book number = "42">
+        <L>የሉቃስ ወንጌል</L>
+        <S>ሉቃ</S>
+    </book>
+    <book number = "43">
+        <L>የዮሐንስ ወንጌል</L>
+        <S>ዮሐ</S>
+    </book>
+    <book number = "44">
+        <L>የሐዋርያት ሥራ</L>
+        <S>ሐዋ</S>
+    </book>
+    <book number = "45">
+        <L>ወደ ሮሜ ሰዎች</L>
+        <S>ሮሜ</S>
+    </book>
+    <book number = "46">
+        <L>1ኛ ወደ ቆሮንቶስ ሰዎች</L>
+        <S>1ኛ ቆሮ</S>
+    </book>
+    <book number = "47">
+        <L>2ኛ ወደ ቆሮንቶስ ሰዎች</L>
+        <S>2ኛ ቆሮ</S>
+    </book>
+    <book number = "48">
+        <L>ወደ ገላትያ ሰዎች</L>
+        <S>ገላ</S>
+    </book>
+    <book number = "49">
+        <L>ወደ ኤፌሶን ሰዎች</L>
+        <S>ኤፌ</S>
+    </book>
+    <book number = "50">
+        <L>ወደ ፊልጵስዩስ ሰዎች</L>
+        <S>ፊል</S>
+    </book>
+    <book number = "51">
+        <L>ወደ ቆላስይስ ሰዎች</L>
+        <S>ቆላ</S>
+    </book>
+    <book number = "52">
+        <L>1ኛ ወደ ተሰሎንቄ ሰዎች</L>
+        <S>1ኛ ተሰ</S>
+    </book>
+    <book number = "53">
+        <L>2ኛ ወደ ተሰሎንቄ ሰዎች</L>
+        <S>2ኛ ተሰ</S>
+    </book>
+    <book number = "54">
+        <L>1ኛ ወደ ጢሞቴዎስ</L>
+        <S>1ኛ ጢሞ</S>
+    </book>
+    <book number = "55">
+        <L>2ኛ ወደ ጢሞቴዎስ</L>
+        <S>2ኛ ጢሞ</S>
+    </book>
+    <book number = "56">
+        <L>ወደ ቲቶ</L>
+        <S>ቲቶ</S>
+    </book>
+    <book number = "57">
+        <L>ወደ ፊልሞና</L>
+        <S>ፊል</S>
+    </book>
+    <book number = "58">
+        <L>ወደ ዕብራውያን</L>
+        <S>ዕብ</S>
+    </book>
+    <book number = "59">
+        <L>የያዕቆብ መልእክት</L>
+        <S>ያዕ</S>
+    </book>
+    <book number = "60">
+        <L>1ኛ የጴጥሮስ መልእክት</L>
+        <S>1ኛ ጴጥ</S>
+    </book>
+    <book number = "61">
+        <L>2ኛ የጴጥሮስ መልእክት</L>
+        <S>2ኛ ጴጥ</S>
+    </book>
+    <book number = "62">
+        <L>1ኛ የዮሐንስ መልእክት</L>
+        <S>1ኛ ዮሐ</S>
+    </book>
+    <book number = "63">
+        <L>2ኛ የዮሐንስ መልእክት</L>
+        <S>2ኛ ዮሐ</S>
+    </book>
+    <book number = "64">
+        <L>3ኛ የዮሐንስ መልእክት</L>
+        <S>3ኛ ዮሐ</S>
+    </book>
+    <book number = "65">
+        <L>የይሁዳ መልእክት</L>
+        <S>ይሁዳ</S>
+    </book>
+    <book number = "66">
+        <L>የዮሐንስ ራእይ</L>
+        <S>ራእይ</S>
+    </book>
+</catalog>    
+
+

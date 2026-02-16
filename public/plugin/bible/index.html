@@ -1,0 +1,116 @@
+<html lang="en">
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Bible Presentation</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+</head>
+<body>
+    <div class="title_bar">Bible Control Pannel</div>
+    <div class="container">
+        <div class="left_section">
+            <div class="bible_type_select">
+                <select id="bible_type_select">
+                    <option value="መደበኛ ትርጉም">መደበኛ ትርጉም</option>
+                    <option value="አዲሱ መደበኛ ትርጉም">አዲሱ መደበኛ ትርጉም</option>
+                    <option value="ቀለል ያለ አማርኛ ትርጉም">ቀለል ያለ አማርኛ ትርጉም</option>
+                </select>
+            </div>
+            <div class="bible_list">
+                <div class="old_testament testament_section">
+                    <div class="title" id="old_book_title">ብሉይ ኪዳን</div>
+                    <div class="book_list_item" id="old_book_list">
+                        
+                    </div>
+                </div>
+                <div class="new_testament testament_section">
+                    <div class="title" id="new_book_title">አዲስ ኪዳን</div>
+                    <div class="book_list_item" id="new_book_list">
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="bible_chapter_number_input">
+                <input type="number" id="chapter_input" placeholder="Chapter Number"/>
+                <input type="number" id="verse_input" placeholder="Verse Number"/>
+            </div>
+        </div>
+        <div class="center_section">
+            <div class="bible_reading" id="bible_reading">
+                <div class="bible_selected_chapter" id="bible_selected_chapter">ዘፍጥረት 12</div>
+                <div class="bible_versus_list" id="bible_versus_list">
+                    
+                </div>
+            </div>
+            <div class="history_and_fornext_container">
+                <div class="recently_added_verses history_and_for_next_section">
+                    <div class="title_bar1 history_title_bar">History</div>
+                    <div class="verses_list1" id="history_list_ui">
+                        <div class="div">No History Yet</div>
+                    </div>
+                </div>
+                <div class="history_and_for_next_section fornext">
+                    <div class="title_bar1 fornext_title_bar">Quee</div>
+                    <div class="verses_list1" id="for_next_verses">
+                        <div class="div">No Quee Yet</div>
+                    </div>
+                    <div class="add_btn1" id="add_btn">+</div>  
+                </div>
+            </div>
+        </div>
+        <div class="right_section">
+            <div class="preview">
+                <div class="title_bar1">Preview</div>
+                <div class="preview_content" id="preview_content">
+                    <iframe src="/../screen/01/" id="preview_iframe"></iframe>
+                </div>    
+            </div>
+            <div class="property">
+                <div class="title_bar1">Property</div>
+                <div class="property_content" id="property_content">
+                    <label for="font_size_input">Font Size:</label>
+                    <input type="number" id="font_size_input" value="16"> px
+                    <br><br>
+                    <label for="line_height_input">Line Height:</label>
+                    <input type="number" id="line_height_input" value="1.5" step="0.1">
+                    <br><br>
+                    <label for="text_color_input">Text Color:</label>
+                    <input type="color" id="text_color_input" value="#000000">
+                    <br><br>
+                    <label for="background_color_input">Background Color:</label>
+                    <input type="color" id="background_color_input" value="#FFFFFF">
+                </div>
+            </div>
+            <div class="button_container">
+                <button class="main_btn prev_btn" id="prev_button">Prev</button>
+                <button class="main_btn show_btn" id="show_button">Show</button>
+                <button class="main_btn next_btn" id="next_button">Next</button>
+            </div>
+        </div>
+    </div>
+    <div class="chat_display_container" id="chat_display_container">
+        <div class="_blink_circle"></div>
+       <div class="chat_box_big">
+        <div class="chat_big_message" id="chat_big_message">Message Here</div>
+        <div>
+            <div id="chat_big_username">Username</div>
+            <div id="chat_big_time">Time</div>
+        </div>
+       </div>
+       <div class="chat_box_history">
+        <div class="chat_history_title">Chat History</div>
+        <ul id="chat_history_list">
+            <li>
+                <div>Message Here</div>
+                <div>Username</div>
+                <div>Time</div>
+            </li>
+        </ul>
+        <div class="close_btn" id="close_btn">X</div>
+       </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src='js/main.js'></script>
+</body>
+</html>

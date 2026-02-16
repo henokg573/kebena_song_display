@@ -1,0 +1,589 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    --background_color:#fff;
+    --font_color:#333;
+    --selected_item_color: #ffcc00;
+    --active_item_color: #ff1e00;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    position:relative;
+    display: flex;
+    flex-direction: column;
+}
+/* for bible_reference menu*/
+.bible_ref_container{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    align-items: center;
+    gap:0.2rem;
+    background-color: beige;
+}
+
+.select_book_type{
+    position: relative;
+    width: 65%;
+    height: 4%;
+}
+.new_old_container{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    height: 7%;
+    gap: 0.2rem;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    z-index: 1001;
+}
+
+.old_book_title{
+    position: relative;
+    display: flex;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.old_book_title:hover{
+    background-color: var(--font_color);
+    color:var(--background_color);
+}
+
+.old_book_title_active{
+    background-color: var(--font_color);
+    color:var(--background_color);
+}
+
+.book_list_container{
+    width: 100%;
+    height: 86%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap:0.2rem;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.book_list_item{
+    width: 80%;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.book_list_item ul{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    gap:0.2rem;
+}
+
+.book_list_item ul::-webkit-scrollbar {
+    width: 4px;
+}
+.book_list_item ul::-webkit-scrollbar-thumb {
+    background-color: var(--font_color);
+    border-radius: 4px;
+}
+
+.chapter_item ul::-webkit-scrollbar {
+    width: 4px;
+}
+.chapter_item ul::-webkit-scrollbar-thumb {
+    background-color: var(--font_color);
+    border-radius: 4px;
+}
+
+.book_list_item ul li{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 3.5rem;
+    background-color: var(--background_color);
+    padding-left: 0.5rem;
+}
+
+.book_list_item ul li.list_item_active{
+    background-color: var(--selected_item_color);
+    color:var(--font_color);
+    font-weight: bold;
+}
+
+.chapter_item ul li.list_item_active{
+    background-color: var(--selected_item_color);
+    color:var(--font_color);
+    font-weight: bold;
+}
+
+.book_list_item ul li div{
+    display: flex;
+    width: 100%;
+    height: 2rem;
+    margin-left: auto;
+    margin-right: 1rem;
+    align-items: center;
+}
+
+.chapter_item{
+    width: 20%;
+    height: 100%;
+    position: relative;
+}
+
+.chapter_item ul{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    gap:0.2rem;
+}
+
+.chapter_item ul li{
+    list-style: none;
+    width: 100%;
+    height: 3rem;
+    background-color:var(--background_color);
+    padding-left: 0.5rem;
+}
+
+.chapter_item ul li:hover{
+    background-color: var(--font_color);
+    color:var(--background_color)
+}
+.book_list_item ul li:hover{
+    background-color: var(--font_color);
+    color:var(--background_color)
+}
+
+.chapter_item ul li div{
+    display: flex;
+    width: 100%;
+    height: 2rem;
+    margin-left: auto;
+    margin-right: 1rem;
+    align-items: center;
+    cursor: pointer;
+}
+
+.close_btn{
+    display: flex;
+    width: 50%;
+    height: 7%;
+    background-color: var(--font_color);
+    color: var(--background_color);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s ease-in-out;
+}
+
+.close_btn:hover{
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+
+/* book and contollers */
+
+.book_and_controlers{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    background-color:beige;
+    color:var(--font_color);
+}
+
+.div_book_title{
+    display: flex;
+    width: 100%;
+    height: 7%;
+    font-size: 1.3rem;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+}
+
+.chapter_data{
+    display: flex;
+    width: 100%;
+    height: 86%;
+    padding: 0.5rem;
+}
+
+.chapter_data ul{
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    display:flex;
+    flex-direction:column;
+    gap:0.5rem;
+}
+.chapter_data ul::-webkit-scrollbar {
+    width: 4px;
+}
+.chapter_data ul::-webkit-scrollbar-thumb {
+    background-color: var(--font_color);
+    border-radius: 4px;
+}
+.chapter_data ul li{
+    width: 100%;
+    height:max-content;
+    padding: 0.3rem;
+    background-color: var(--background_color);
+    display: flex;
+    flex-direction: row;
+    gap:0.3rem;
+    cursor: pointer;
+}
+.chapter_data ul li:hover{
+    background-color: var(--font_color);
+    color:var(--background_color);
+    transition: 0.2s ease-in-out;
+}
+.chapter_data ul li.item_active{
+    background-color: var(--selected_item_color);
+    color:var(--font_color);
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+.chapter_data ul li div:first-child{
+    font-weight: bold;
+    color: var(--active_item_color);
+    width: 10%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.chapter_data ul li div:last-child{
+    width: 90%;
+    height: auto;
+}
+
+
+/* controllers */
+.control_btn{
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: env(safe-area-inset-bottom, 0);
+    display: flex;
+    width: 100%;
+    height: 7%;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--font_color);
+    color: var(--background_color);
+    gap:0.5rem;
+}
+
+.btn_control_item{
+
+    display: flex;
+    width: 20%;
+    height: 80%;
+    padding: 0.5rem;
+    color: var(--background_color);
+    border-radius: 5px;
+    justify-content: space-evenly;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.068);
+}
+.btn_control_item:hover{
+    background-color: var(--selected_item_color);
+    color: var(--font_color);
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.btn_control_item.list_item_active{
+    background-color: var(--active_item_color);
+    color: var(--font_color);
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+
+/* menu icon styles */
+.menu_items{
+    position: absolute;
+    top: 40%;
+    right: 0;
+    width: 3rem;
+    height: max-content;
+    display: flex;
+    margin-right: 0.5rem;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    z-index: 1100;
+}
+.menu{
+    position: relative;
+    height:3rem;
+    width:3rem;
+    background-color: var(--font_color);
+    color: var(--background_color);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.menu:hover{
+    background-color: var(--selected_item_color);
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+    color:var(--font_color);
+}
+.menu img{
+    width: 1.2rem;
+    height: 1.2rem;
+    filter: invert(100%);
+}
+.menu div{
+    position: relative;
+    font-size: 0.5rem;
+}
+
+/* message box styles */
+.message_box{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.5);
+    z-index: 1101;
+}
+.message_box_container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    height: 90%;
+    background-color: var(--background_color);
+    border-radius: 15px;
+    padding:0.5rem;
+}
+
+.chat_message{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 70%;
+}
+
+.chat_box_title{
+    position: relative;
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.message_item{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width:100%;
+    height: 90%;
+    overflow-y: auto;
+}
+
+.message_item ul{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    gap:0.2rem;
+}
+.message_item ul::-webkit-scrollbar {
+    width: 4px;
+}
+.message_item ul::-webkit-scrollbar-thumb {
+    background-color: var(--font_color);
+    border-radius: 4px;
+}
+.message_item ul li{
+    position: relative;
+    list-style: none;
+    display: flex;
+    width: 100%;
+    height: max-content;
+    padding: 0.5rem;
+    background-color:rgb(252, 245, 236);
+}
+
+.message_item ul li div:first-child{
+    width: 100%;
+}
+.message_item ul li div:last-child{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+}
+
+.message_item ul li div:last-child div:first-child{
+    font-weight: bold;
+}
+
+.message_item ul li div:last-child div:last-child{
+    width: max-content;
+    font-size: 0.6rem;
+}
+
+.close_chat_btn{
+    position: absolute;
+    top:0;
+    right: 0;
+    width: 2rem;
+    height: 2rem;
+    color: var(--background_color);
+    background-color: var(--active_item_color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 50%;
+    margin: 0.5rem;
+    font-size: 1.2rem;
+    transition: 0.2s ease-in-out;
+}
+.close_chat_btn:hover{
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+/* chat input styles */
+
+.chat_input{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    width: 100%;
+    height: max-content;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+
+.message_input{
+    min-width: 80%;
+    max-width: 100%;
+    min-height: 3rem;
+    max-height: 5rem;
+}
+
+.send_btn{
+    position: relative;
+    width:10rem;
+    height: 1.5rem;
+    display: flex;
+    color: var(--font_color);
+    background-color: var(--selected_item_color);
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* name form */
+.name_form{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    z-index: 1102;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:1rem;
+}
+
+.name_form_container{
+    position: relative;
+    width: max-content;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+    padding: 1.5rem;
+    background-color: var(--background_color);
+    color: #333;
+    border-radius: 15px;
+}
+
+.name_input{
+    width: 18rem;
+    height: 2.5rem;
+    padding: 0.5rem;
+}
+.name_title{
+    width: 18rem;
+    height: 1.8rem;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.name_submit{
+    width: 12rem;
+    height: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--font_color);
+    background-color: var(--selected_item_color);
+    border-radius: 5px;
+    cursor: pointer;
+}

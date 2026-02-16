@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Bible Mobile Control</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1,viewport-fit=cover'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+    </head>
+    <body>
+        <div class="container">
+            <div class="bible_ref_container" id="bible_ref_container">
+                <select name="bible_type_select" id="select_book_type" class="select_book_type">
+                    <option value="መደበኛ ትርጉም">መደበኛ ትርጉም</option>
+                    <option value="አዲሱ መደበኛ ትርጉም">አዲሱ መደበኛ ትርጉም</option>
+                    <option value="ቀለል ያለ አማርኛ ትርጉም">ቀለል ያለ አማርኛ ትርጉም</option>
+                </select>
+                <div class="new_old_container">
+                    <div class="old_book_title" id="old_book_title">ብሉይ ኪዳን</div>
+                    <div class="old_book_title" id="new_book_title">አዲስ ኪዳን</div>
+                </div>
+                <div class="book_list_container">
+                    <div class="book_list_item" id="book_list_item">
+                    </div>
+                    <div class="chapter_item" id="chapter_item">
+                        
+                    </div>
+                </div>
+                <div class="close_btn" id="close_btn">Close</div>
+            </div>
+            <div class="book_and_controlers">
+                <div class="div_book_title" id="div_book_title">
+                    ዘፍጥረት 12
+                </div>
+                <div class="chapter_data" id="chapter_data">
+                    <ul>
+                        <li><div>1</div><div>ከዚህም በኋላ ሙሴና አሮን መጥተው ፈርዖንን እንዲህ አሉት፦ የእስራኤል አምላክ እግዚአብሔር እንዲህ ይላል፦ በምድረ በዳ በዓል ያደርግልኝ ዘንድ ሕዝቤን ልቀቅ።</div></li>
+                        <li><div>2</div><div>ፈርዖንም፦ ቃሉን እሰማ ዘንድ እስራኤልንስ እለቅቅ ዘንድ እግዚአብሔር ማን ነው? እግዚአብሔርን አላውቅም፥ እስራኤልንም ደግሞ አልለቅቅም አለ።</div></li>
+                        <li><div>3</div><div>እርሱም፦ የዕብራውያን አምላክ ተገናኘን፤ ቸነፈር ወይም ሰይፍ እንዳይጥልብን የሦስት ቀን መንገድ በምድረ በዳ እንድንሄድ፥ ለአምላካችን ለእግዚአብሔር እንድንሠዋ እንለምንሃለን አሉት።</div></li>
+                        <li><div>4</div><div>የግብፅ ንጉሥም፦ አንተ ሙሴ አንተም አሮን፥ ሕዝቡን ለምን ሥራቸውን ታስተዋላችሁ? ወደ ተግባራችሁ ሂዱ አላቸው።</div></li>
+                    </ul>
+                </div>
+                <div class="control_btn">
+                    <div class="btn_control_item" id="menu_btn">Menu</div>
+                    <div class="btn_control_item" id="prev_btn">Prev</div>
+                    <div class="btn_control_item" id="next_btn">Next</div>
+                    <div class="btn_control_item show_hide" id="show_hide_btn">Show</div>
+                </div>
+            </div>
+            <div class="menu_items">
+                <div class="item_message menu" id="item_message"><img src="../data/icons/message-square-list-svgrepo-com.svg" alt="message"><div>Message</div></div>
+                <div class="item_sync menu" id="item_sync"><img src="../data/icons/sync-svgrepo-com.svg" alt="sync"><div>Sync</div></div>
+            </div>
+            <div class="message_box" id="message_box">
+                <div class="message_box_container" id="message_box_container">
+                    <div class="chat_message" id="chat_message">
+                        <div class="chat_box_title">Messages</div>
+                        <div class="message_item" id="message_item">
+                        <div>
+                            No message yet!
+                        </div>
+                        </div>
+                    </div>
+                    <div class="chat_input" id="chat_input">
+                        <textarea type="text" class="message_input" id="message_input" placeholder="Type your message..."></textarea>
+                        <div class="send_btn" id="send_btn">Send</div>
+                    </div>
+                    <div class="close_chat_btn" id="close_chat_btn">x</div>
+                </div>
+                
+            </div>
+            <div class="name_form" id="name_form">
+                    <div class="name_form_container">
+                        <div class="name_title">Name</div>
+                        <input type="text" class="name_input" id="name_input" name="name" placeholder="Enter your name"/>
+                        <div class="name_submit" id="name_submit">Submit</div>
+                        <div class="close_chat_btn" id="close_name_btn">x</div>
+                    </div>
+            </div>
+        </div>
+    </body>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>
+</html>

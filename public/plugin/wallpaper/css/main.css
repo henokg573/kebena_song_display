@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    --background_color: #f4f4f4;
+    --primary_color: #333;
+    --active_color: #ffcc00;
+}
+
+.wallpaper_container{
+    position: relative;
+    font-family: Arial, sans-serif;
+    background-color: var(--background_color);
+    color: var(--primary_color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.wallpaper_header{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 6%;
+    background-color: var(--primary_color);
+    color: #fff;
+}
+.wallpaper_body{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #555;
+    overflow-y: auto;
+    width: 100%;
+    height: 94%;
+}
+.file_container{
+    position: relative;
+    display: flex;
+    flex-direction: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+   
+    gap: 1.5rem;
+}
+.file_item{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10rem;
+    height: 10rem;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+.file_item:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    background-color: var(--active_color);
+    color:#fff;
+    transition: 0.2s ease-in-out;
+}
+
+.file_name{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    padding: 0.5rem 0;
+    font-size: 1rem;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+
+
+.add_btn{
+    position: absolute;
+    display: flex;
+    bottom:2rem;
+    right:2rem;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: var(--primary_color);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.add_btn:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    background-color: var(--active_color);
+    color:#fff;
+    transition: 0.2s ease-in-out;
+}
